@@ -1,0 +1,158 @@
+.custom-node {
+  background: #4a5568;
+  color: white;
+  border-radius: 8px;
+  padding: 12px 20px;
+  min-width: 100px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #2d3748;
+}
+
+.custom-node:hover {
+  background: #5a6778;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  border-color: #f7941d;
+}
+
+.custom-node.has-children {
+  cursor: pointer;
+}
+
+/* Selected node styling */
+.custom-node.selected {
+  background: #3b4a5a;
+  border: 3px solid #f7941d;
+  box-shadow: 0 0 0 4px rgba(247, 148, 29, 0.2);
+  transform: scale(1.05);
+}
+
+/* Search highlight */
+.custom-node.search-highlight {
+  background: #2d6a4f;
+  border: 3px solid #52b788;
+  box-shadow: 0 0 0 4px rgba(82, 183, 136, 0.3);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 4px rgba(82, 183, 136, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(82, 183, 136, 0.1);
+  }
+}
+
+.node-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.node-label {
+  font-weight: 500;
+  font-size: 14px;
+  user-select: none;
+}
+
+.node-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.add-node-btn {
+  background: #52b788;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+  line-height: 1;
+}
+
+.add-node-btn:hover {
+  background: #40916c;
+  transform: scale(1.15);
+  box-shadow: 0 2px 8px rgba(82, 183, 136, 0.4);
+}
+
+.add-node-btn:active {
+  transform: scale(0.95);
+}
+
+.delete-node-btn {
+  background: #e63946;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+  line-height: 1;
+}
+
+.delete-node-btn:hover {
+  background: #d62828;
+  transform: scale(1.15);
+  box-shadow: 0 2px 8px rgba(230, 57, 70, 0.4);
+}
+
+.delete-node-btn:active {
+  transform: scale(0.95);
+}
+
+.collapse-btn {
+  background: #f7941d;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+  line-height: 1;
+}
+
+.collapse-btn:hover {
+  background: #d97706;
+  transform: scale(1.15);
+  box-shadow: 0 2px 8px rgba(247, 148, 29, 0.4);
+}
+
+.collapse-btn:active {
+  transform: scale(0.95);
+}
+
+/* Handle styles */
+.react-flow__handle {
+  background: #f7941d;
+  width: 10px;
+  height: 10px;
+  border: 2px solid white;
+}

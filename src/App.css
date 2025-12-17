@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #f8fafc;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* React Flow custom styles */
+.react-flow {
+  background: #f8fafc;
+}
+
+.react-flow__node {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.react-flow__edge-path {
+  stroke: #94a3b8;
+  stroke-width: 2;
+  transition: all 0.3s ease;
+}
+
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: #f7941d;
+  stroke-width: 3;
+  filter: drop-shadow(0 0 4px rgba(247, 148, 29, 0.5));
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #f7941d;
+  stroke-width: 3;
+}
+
+/* Controls styling */
+.react-flow__controls {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: none;
+}
+
+.react-flow__controls-button {
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  transition: background 0.2s;
+}
+
+.react-flow__controls-button:hover {
+  background: #f1f5f9;
+}
+
+/* Minimap styling */
+.react-flow__minimap {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
